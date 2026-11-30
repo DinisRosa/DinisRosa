@@ -1,5 +1,5 @@
 <div align="center">
 
-<img src="./bio-ia.svg" alt="Animação: ADN e prótese que se corrompem e se transformam numa rede neuronal e num gráfico de dados" width="100%" /><img src="./assets/curso-v2.svg" alt="Curso · Licenciatura em Engenharia Biomédica, Universidade do Minho" width="50%" /><img src="./assets/mestrado-v2.svg" alt="Mestrado · Inteligência Artificial e Ciência de Dados, Universidade de Coimbra" width="50%" />
+<img src="./bio-ia.svg" alt="Animação: ADN e prótese que se corrompem e se transformam numa rede neuronal e num gráfico de dados" width="100%" /><img src="./assets/curso-v3.svg" alt="Curso · Engenharia Biomédica, Universidade do Minho" width="50%" /><img src="./assets/mestrado-v2.svg" alt="Mestrado · Inteligência Artificial e Ciência de Dados, Universidade de Coimbra" width="50%" />
 
 </div>
