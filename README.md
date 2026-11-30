@@ -17,7 +17,7 @@
 
 ## 🎓 Curso · LEBIOM
 
-> Licenciatura em Engenharia Biomédica
+> Licenciatura em Engenharia Biomédica (Universidade do Minho)
 
 | Projeto | Área | |
 |:--|:--|:--|
@@ -29,7 +29,7 @@
 
 ## 🎯 Mestrado · MIACD
 
-> Projetos da série **IACH-AIS-Project**
+> Mestrado em Inteligência Artificial e Ciência de Dados (Univercidade de Coimbra)
 
 <table>
   <tr>
