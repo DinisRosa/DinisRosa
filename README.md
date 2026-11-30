@@ -9,6 +9,8 @@
 ![Prolog](https://img.shields.io/badge/Prolog-74283C?style=for-the-badge&logo=swipl&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
 
+<img src="./terminal.svg" alt="Terminal animado: Dinis Rosa, Engenharia Biomédica, Mestrado MIACD" width="660" />
+
 **Os meus projetos, organizados por fase: do curso ao mestrado, passando pelas ideias que construo por gosto.**
 
 </div>
