@@ -6,7 +6,7 @@
 - [Site-de-FE](https://github.com/DinisRosa/Site-de-FE)
 - [Base-de-Dados](https://github.com/DinisRosa/Base-de-Dados)
 
-## Mestrado (IACD)
+## Mestrado (MIACD)
 
 - [IACH-AIS-Project](https://github.com/DinisRosa/IACH-AIS-Project)
 - [IACH-AIS-Project_2](https://github.com/DinisRosa/IACH-AIS-Project_2)
